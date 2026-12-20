@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T19:39:18.202565+00:00",
+  "updated_at": "2026-12-20T22:52:36.252123+00:00",
   "source": "NOAA NDBC (https://www.ndbc.noaa.gov)",
   "stations": {
     "46026": {
-      "direction_degrees": 210.0,
-      "speed_knots": 19.4384
+      "direction_degrees": 240.0,
+      "speed_knots": 21.38224
     },
     "46012": {
       "direction_degrees": 330.0,
       "speed_knots": 13.60688
     },
     "46042": {
-      "direction_degrees": 210.0,
-      "speed_knots": 15.55072
+      "direction_degrees": 230.0,
+      "speed_knots": 17.49456
     }
   }
 }
